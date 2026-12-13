@@ -151,7 +151,7 @@ Solo necesitas el juego en Steam para Windows de 64 bits y el paquete completo d
 
 Por una decisión técnica de la traducción, se mantuvieron en inglés algunos términos, como <em>Mental Lock</em> y <em>Timie</em>, para que coincidan con los que aparecen en la interfaz del juego.
 
-En los títulos de los capítulos se incluyeron ambos idiomas. Así puedes leer el título en español y usar el nombre original para buscar guías.
+En los títulos de los capítulos se incluyeron ambos idiomas.
 
 <p align="center">
   <img src="docs/img/capitulo.svg" width="680" alt="El capítulo 1 de Ryuki muestra Anyone Imagines y Cualquiera imagina">
