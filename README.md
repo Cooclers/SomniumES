@@ -39,9 +39,9 @@ El «Ah...» de «Ah... Es Brahman» conserva la reacción antes de nombrar el l
 </details>
 
 <p align="center">
-  <strong>Primera versión en preparación</strong><br>
-  <a href="https://github.com/Cooclers/SomniumES/releases"><img src="docs/img/versiones.png" width="350" alt="Ver versiones de Somnium ES en GitHub Releases"></a><br>
-  El instalador se publicará en <strong>Releases</strong>. La opción <strong>Code → Download ZIP</strong> solo descarga el repositorio.
+  <strong>Versión de prueba · v1.0.0-rc.3 · 491 MB</strong><br>
+  <a href="https://github.com/Cooclers/SomniumES/releases/download/v1.0.0-rc.3/SomniumES-1.0.0-rc.3-win-x64.zip"><img src="docs/img/descargar.png" width="350" alt="Descargar el parche para Windows x64"></a><br>
+  <a href="https://github.com/Cooclers/SomniumES/releases">Ver todas las versiones</a>
 </p>
 
 <a name="instalación"></a>
